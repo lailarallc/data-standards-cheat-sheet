@@ -44,7 +44,7 @@ Maintenance — see Recurring maintenance section
 - [x] Part 3 — Retailer Quick-Reference table ✓ — closed June 10, 2026
 - [x] Part 4 — Compliance Horizon (Sunrise 2027 + FSMA 204) ✓
 - [x] Part 5 — Logistics Numbers ✓ — closed June 11, 2026
-- [x] GTIN anatomy SVG diagram ✓ — June 11, 2026 (diagrams/gtin-anatomy.svg; two rows: indicator-1 case GTIN 10614140000010, padded GTIN-12 00614140000099; check digits verified via seed_config.py algorithm)
+- [x] GTIN anatomy SVG diagram ✓ — June 11, 2026 (diagrams/gtin-anatomy.svg; two rows: indicator-1 case GTIN 10614141000019, padded GTIN-12 00614141000098; check digits verified via seed_config.py algorithm; prefix moved from 0614140 to GS1 demonstration prefix 0614141 on 2026-12-05)
 - [x] GDSN flow SVG diagram ✓ — June 11, 2026 (diagrams/gdsn-flow.svg; CIC states match §2.4 exactly)
 - [x] Cross-links to portfolio tools in each section ✓ — June 11, 2026 (gtin.lailarallc.com, preflight.lailarallc.com, dimensions.lailarallc.com)
 
