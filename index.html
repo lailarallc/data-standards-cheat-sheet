@@ -68,39 +68,39 @@
            alt="GTIN-14 anatomy: indicator digit, GS1 company prefix, item reference, and check digit. Two rows: case-level indicator-1 example (10614141000019) and padded GTIN-12 indicator-0 example (00614141000098)."
            width="100%" style="max-width:800px;display:block;margin:20px auto 8px;">
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Format</th>
-              <th>Digits</th>
-              <th>Barcode type</th>
-              <th>Primary use</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Format</th>
+              <th role="columnheader">Digits</th>
+              <th role="columnheader">Barcode type</th>
+              <th role="columnheader">Primary use</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td><strong>GTIN-8</strong></td>
-              <td>8</td>
-              <td>EAN-8</td>
-              <td>Small items, outside North America</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell"><strong>GTIN-8</strong></td>
+              <td role="cell" data-label="Digits">8</td>
+              <td role="cell" data-label="Barcode type">EAN-8</td>
+              <td role="cell" data-label="Primary use">Small items, outside North America</td>
             </tr>
-            <tr>
-              <td><strong>GTIN-12</strong></td>
-              <td>12</td>
-              <td>UPC-A</td>
-              <td>Consumer units in North America (the everyday "UPC")</td>
+            <tr role="row">
+              <td role="cell"><strong>GTIN-12</strong></td>
+              <td role="cell" data-label="Digits">12</td>
+              <td role="cell" data-label="Barcode type">UPC-A</td>
+              <td role="cell" data-label="Primary use">Consumer units in North America (the everyday "UPC")</td>
             </tr>
-            <tr>
-              <td><strong>GTIN-13</strong></td>
-              <td>13</td>
-              <td>EAN-13</td>
-              <td>Consumer units outside North America (the everyday "EAN")</td>
+            <tr role="row">
+              <td role="cell"><strong>GTIN-13</strong></td>
+              <td role="cell" data-label="Digits">13</td>
+              <td role="cell" data-label="Barcode type">EAN-13</td>
+              <td role="cell" data-label="Primary use">Consumer units outside North America (the everyday "EAN")</td>
             </tr>
-            <tr>
-              <td><strong>GTIN-14</strong></td>
-              <td>14</td>
-              <td>ITF-14 / GS1-128</td>
-              <td>Cases, inner packs, groupings (never scanned at consumer POS)</td>
+            <tr role="row">
+              <td role="cell"><strong>GTIN-14</strong></td>
+              <td role="cell" data-label="Digits">14</td>
+              <td role="cell" data-label="Barcode type">ITF-14 / GS1-128</td>
+              <td role="cell" data-label="Primary use">Cases, inner packs, groupings (never scanned at consumer POS)</td>
             </tr>
           </tbody>
         </table>
@@ -113,17 +113,17 @@
       <p>A GTIN-14 is built from a GTIN-12 or GTIN-13 with one digit prepended (the indicator digit) and a recalculated check digit.</p>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Indicator digit</th>
-              <th>Meaning</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Indicator digit</th>
+              <th role="columnheader">Meaning</th>
             </tr>
           </thead>
-          <tbody>
-            <tr><td><strong>1-8</strong></td><td>Different packaging levels (inner pack, case, display shipper, pallet, etc.). GS1 assigns no fixed meaning per digit: each brand assigns these to its own hierarchy levels. One company's "1" may be an inner pack; another's may be a full case.</td></tr>
-            <tr><td><strong>9</strong></td><td>Variable-measure item: weight or quantity varies at point of sale (bulk, catch-weight)</td></tr>
-            <tr><td><strong>0</strong></td><td>Not a valid true indicator digit. A 14-digit string starting with 0 is a padded GTIN-12 or GTIN-13, not a GTIN-14. Adding filler zeros to a shorter GTIN does not create a new identifier.</td></tr>
+          <tbody role="rowgroup">
+            <tr role="row"><td role="cell"><strong>1-8</strong></td><td role="cell" data-label="Meaning">Different packaging levels (inner pack, case, display shipper, pallet, etc.). GS1 assigns no fixed meaning per digit: each brand assigns these to its own hierarchy levels. One company's "1" may be an inner pack; another's may be a full case.</td></tr>
+            <tr role="row"><td role="cell"><strong>9</strong></td><td role="cell" data-label="Meaning">Variable-measure item: weight or quantity varies at point of sale (bulk, catch-weight)</td></tr>
+            <tr role="row"><td role="cell"><strong>0</strong></td><td role="cell" data-label="Meaning">Not a valid true indicator digit. A 14-digit string starting with 0 is a padded GTIN-12 or GTIN-13, not a GTIN-14. Adding filler zeros to a shorter GTIN does not create a new identifier.</td></tr>
           </tbody>
         </table>
       </div>
@@ -144,27 +144,27 @@
 
       <p><strong>Worked example</strong> (GTIN-13 without check digit: <code>629104150021</code>):</p>
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Position</th>
-              <th>6</th><th>2</th><th>9</th><th>1</th><th>0</th><th>4</th>
-              <th>1</th><th>5</th><th>0</th><th>0</th><th>2</th><th>1</th>
-              <th>Check</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Position</th>
+              <th role="columnheader">6</th><th role="columnheader">2</th><th role="columnheader">9</th><th role="columnheader">1</th><th role="columnheader">0</th><th role="columnheader">4</th>
+              <th role="columnheader">1</th><th role="columnheader">5</th><th role="columnheader">0</th><th role="columnheader">0</th><th role="columnheader">2</th><th role="columnheader">1</th>
+              <th role="columnheader">Check</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>Weight</td>
-              <td>×1</td><td>×3</td><td>×1</td><td>×3</td><td>×1</td><td>×3</td>
-              <td>×1</td><td>×3</td><td>×1</td><td>×3</td><td>×1</td><td>×3</td>
-              <td>—</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell">Weight</td>
+              <td role="cell" data-label="6">×1</td><td role="cell" data-label="2">×3</td><td role="cell" data-label="9">×1</td><td role="cell" data-label="1">×3</td><td role="cell" data-label="0">×1</td><td role="cell" data-label="4">×3</td>
+              <td role="cell" data-label="1">×1</td><td role="cell" data-label="5">×3</td><td role="cell" data-label="0">×1</td><td role="cell" data-label="0">×3</td><td role="cell" data-label="2">×1</td><td role="cell" data-label="1">×3</td>
+              <td role="cell" data-label="Check">—</td>
             </tr>
-            <tr>
-              <td>Product</td>
-              <td>6</td><td>6</td><td>9</td><td>3</td><td>0</td><td>12</td>
-              <td>1</td><td>15</td><td>0</td><td>0</td><td>2</td><td>3</td>
-              <td><strong>= 57</strong></td>
+            <tr role="row">
+              <td role="cell">Product</td>
+              <td role="cell" data-label="6">6</td><td role="cell" data-label="2">6</td><td role="cell" data-label="9">9</td><td role="cell" data-label="1">3</td><td role="cell" data-label="0">0</td><td role="cell" data-label="4">12</td>
+              <td role="cell" data-label="1">1</td><td role="cell" data-label="5">15</td><td role="cell" data-label="0">0</td><td role="cell" data-label="0">0</td><td role="cell" data-label="2">2</td><td role="cell" data-label="1">3</td>
+              <td role="cell" data-label="Check"><strong>= 57</strong></td>
             </tr>
           </tbody>
         </table>
@@ -176,19 +176,19 @@
       <h3>Packaging Hierarchy: Which GTIN Goes Where</h3>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Pack level</th>
-              <th>GTIN format</th>
-              <th>Where it appears</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Pack level</th>
+              <th role="columnheader">GTIN format</th>
+              <th role="columnheader">Where it appears</th>
             </tr>
           </thead>
-          <tbody>
-            <tr><td>Each (consumer unit)</td><td>GTIN-12 or GTIN-13</td><td>POS barcode on the retail package; every retailer item-setup form</td></tr>
-            <tr><td>Inner pack</td><td>GTIN-14 (indicator 1-8)</td><td>Wholesale/distributor ordering; some retailer forms require it</td></tr>
-            <tr><td>Case (master carton)</td><td>GTIN-14 (indicator 1-8)</td><td>Warehouse receiving, EDI 856 ASN, warehouse management systems</td></tr>
-            <tr><td>Pallet (SSCC)</td><td>SSCC (18 digits, not a GTIN)</td><td>Shipping labels (GS1-128), EDI 856; identifies a specific shipment, not a product</td></tr>
+          <tbody role="rowgroup">
+            <tr role="row"><td role="cell">Each (consumer unit)</td><td role="cell" data-label="GTIN format">GTIN-12 or GTIN-13</td><td role="cell" data-label="Where it appears">POS barcode on the retail package; every retailer item-setup form</td></tr>
+            <tr role="row"><td role="cell">Inner pack</td><td role="cell" data-label="GTIN format">GTIN-14 (indicator 1-8)</td><td role="cell" data-label="Where it appears">Wholesale/distributor ordering; some retailer forms require it</td></tr>
+            <tr role="row"><td role="cell">Case (master carton)</td><td role="cell" data-label="GTIN format">GTIN-14 (indicator 1-8)</td><td role="cell" data-label="Where it appears">Warehouse receiving, EDI 856 ASN, warehouse management systems</td></tr>
+            <tr role="row"><td role="cell">Pallet (SSCC)</td><td role="cell" data-label="GTIN format">SSCC (18 digits, not a GTIN)</td><td role="cell" data-label="Where it appears">Shipping labels (GS1-128), EDI 856; identifies a specific shipment, not a product</td></tr>
           </tbody>
         </table>
       </div>
@@ -227,33 +227,33 @@
       <p>A GDSN data pool is the GS1-certified intermediary that validates your item record and routes it to retail and distributor recipients. Kroger's Item API (KIA) requires brands to choose from three named providers. GS1 lists 45 certified pools, including Salsify, Commport and iTradeNetwork in North America.</p>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Provider</th>
-              <th>GDSN pool</th>
-              <th>Retailer mandates</th>
-              <th>Pricing model</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Provider</th>
+              <th role="columnheader">GDSN pool</th>
+              <th role="columnheader">Retailer mandates</th>
+              <th role="columnheader">Pricing model</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td><strong>Syndigo</strong><br><span style="font-size:12px;color:var(--text-secondary)">Announced 1WorldSync purchase September 3, 2025</span></td>
-              <td>GS1-certified. By Syndigo's own figures, the combined pool holds 97% of US GLNs and the company serves 90% of the top 20 US retailers. Syndigo claims a 90% publication success rate and says some long-established pools manage 70% or less; it does not define success.</td>
-              <td><strong>Kroger Our Brands and Harris Teeter</strong> items must for now go through Syndigo (general merchandise and floral excepted). No other retailer-specific mandates publicly documented.</td>
-              <td class="gotcha">Varies: structured as revenue-based, SKU-count, or per-recipient tiers depending on contract. Precise pricing not publicly available.</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell"><strong>Syndigo</strong><br><span style="font-size:12px;color:var(--text-secondary)">Announced 1WorldSync purchase September 3, 2025</span></td>
+              <td role="cell" data-label="GDSN pool">GS1-certified. By Syndigo's own figures, the combined pool holds 97% of US GLNs and the company serves 90% of the top 20 US retailers. Syndigo claims a 90% publication success rate and says some long-established pools manage 70% or less; it does not define success.</td>
+              <td role="cell" data-label="Retailer mandates"><span class="cell-value"><strong>Kroger Our Brands and Harris Teeter</strong> items must for now go through Syndigo (general merchandise and floral excepted). No other retailer-specific mandates publicly documented.</span></td>
+              <td role="cell" data-label="Pricing model" class="gotcha">Varies: structured as revenue-based, SKU-count, or per-recipient tiers depending on contract. Precise pricing not publicly available.</td>
             </tr>
-            <tr>
-              <td><strong>Salsify</strong></td>
-              <td>GS1-certified data pool; operates independently from Syndigo; interoperable with other GDSN pools. Part of Salsify&rsquo;s broader PIM and product experience management platform, with AI-powered GDSN feedback troubleshooting (FeedbackIQ).</td>
-              <td>Kroger: one of three KIA certified providers. No other retailer-specific mandates publicly documented.</td>
-              <td class="gotcha">Not publicly available.</td>
+            <tr role="row">
+              <td role="cell"><strong>Salsify</strong></td>
+              <td role="cell" data-label="GDSN pool">GS1-certified data pool; operates independently from Syndigo; interoperable with other GDSN pools. Part of Salsify&rsquo;s broader PIM and product experience management platform, with AI-powered GDSN feedback troubleshooting (FeedbackIQ).</td>
+              <td role="cell" data-label="Retailer mandates">Kroger: one of three KIA certified providers. No other retailer-specific mandates publicly documented.</td>
+              <td role="cell" data-label="Pricing model" class="gotcha">Not publicly available.</td>
             </tr>
-            <tr>
-              <td><strong>1WorldSync</strong><br><span style="font-size:12px;color:var(--text-secondary)">Owned by Syndigo</span></td>
-              <td>Still runs as its own platform: GS1 lists 1WorldSync Item Management separately from Syndigo, and it shipped monthly releases through September 2026. Syndigo calls the integration phased and has published no migration date for item data. Existing 1WorldSync contracts honored per Syndigo's stated commitments.</td>
-              <td>Kroger: one of three KIA certified providers. Kroger says the acquisition does not change that.</td>
-              <td class="gotcha">Not publicly available. Syndigo says no immediate pricing changes are planned.</td>
+            <tr role="row">
+              <td role="cell"><strong>1WorldSync</strong><br><span style="font-size:12px;color:var(--text-secondary)">Owned by Syndigo</span></td>
+              <td role="cell" data-label="GDSN pool">Still runs as its own platform: GS1 lists 1WorldSync Item Management separately from Syndigo, and it shipped monthly releases through September 2026. Syndigo calls the integration phased and has published no migration date for item data. Existing 1WorldSync contracts honored per Syndigo's stated commitments.</td>
+              <td role="cell" data-label="Retailer mandates">Kroger: one of three KIA certified providers. Kroger says the acquisition does not change that.</td>
+              <td role="cell" data-label="Pricing model" class="gotcha">Not publicly available. Syndigo says no immediate pricing changes are planned.</td>
             </tr>
           </tbody>
         </table>
@@ -264,69 +264,69 @@
       <p>GDSN validates format and presence, not accuracy. The errors below either block publication immediately (visible, fixable before any product ships) or pass validation but generate chargebacks once the item is in distribution (silent, cumulative). The silent errors cost more. See the full <a href="https://lailarallc.com/blog/gdsn-attribute-errors-retailer-rejection">GDSN rejection attribute breakdown</a> for worked examples and cost context.</p>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Attribute</th>
-              <th>What triggers rejection</th>
-              <th>Food-brand note</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Attribute</th>
+              <th role="columnheader">What triggers rejection</th>
+              <th role="columnheader">Food-brand note</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td><strong>Brand name</strong></td>
-              <td>Doesn&rsquo;t match the recipient&rsquo;s approved brand list exactly: legal suffix, capitalization, and spacing all matter. &ldquo;Meridian Foods LLC&rdquo; and &ldquo;Meridian Foods&rdquo; are different strings.</td>
-              <td>Check the retailer&rsquo;s brand registration, not your own records. If the brand isn&rsquo;t registered with the recipient, the publication stalls regardless of what the GDSN record says.</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell"><strong>Brand name</strong></td>
+              <td role="cell" data-label="What triggers rejection">Doesn&rsquo;t match the recipient&rsquo;s approved brand list exactly: legal suffix, capitalization, and spacing all matter. &ldquo;Meridian Foods LLC&rdquo; and &ldquo;Meridian Foods&rdquo; are different strings.</td>
+              <td role="cell" data-label="Food-brand note">Check the retailer&rsquo;s brand registration, not your own records. If the brand isn&rsquo;t registered with the recipient, the publication stalls regardless of what the GDSN record says.</td>
             </tr>
-            <tr>
-              <td><strong>GLN (three required)</strong></td>
-              <td>Manufacturer GLN, information provider GLN, or brand owner GLN missing. All three must be populated. Many brands populate one and leave the other two blank.</td>
-              <td>Register GLNs via GS1 Company Database (GEPIR). The same company may need multiple GLNs if it holds multiple roles, e.g., acting as its own information provider.</td>
+            <tr role="row">
+              <td role="cell"><strong>GLN (three required)</strong></td>
+              <td role="cell" data-label="What triggers rejection">Manufacturer GLN, information provider GLN, or brand owner GLN missing. All three must be populated. Many brands populate one and leave the other two blank.</td>
+              <td role="cell" data-label="Food-brand note">Register GLNs via GS1 Company Database (GEPIR). The same company may need multiple GLNs if it holds multiple roles, e.g., acting as its own information provider.</td>
             </tr>
-            <tr>
-              <td><strong>GTIN hierarchy</strong></td>
-              <td>Wrong parent-child link, or a case GTIN not yet registered in GS1 Global Registry. Common when a new pack configuration is added and linked to the wrong unit level.</td>
-              <td>Adding a 12-count club-store case alongside an existing 6-count? The new case GTIN must be registered in GS1 Global Registry before publication; linking it to the wrong unit level blocks the entire record.</td>
+            <tr role="row">
+              <td role="cell"><strong>GTIN hierarchy</strong></td>
+              <td role="cell" data-label="What triggers rejection">Wrong parent-child link, or a case GTIN not yet registered in GS1 Global Registry. Common when a new pack configuration is added and linked to the wrong unit level.</td>
+              <td role="cell" data-label="Food-brand note">Adding a 12-count club-store case alongside an existing 6-count? The new case GTIN must be registered in GS1 Global Registry before publication; linking it to the wrong unit level blocks the entire record.</td>
             </tr>
-            <tr>
-              <td><strong>Barcode type</strong></td>
-              <td>gs1TradeItemIdentificationKeyValue doesn&rsquo;t match the recipient&rsquo;s expected barcode type. A UPC-A submitted where the retailer expects EAN-13 fails even though the underlying number is valid.</td>
-              <td>US food brands almost always publish UPC-A (GTIN-12). Confirm the recipient&rsquo;s expected type before first publication. Mismatches don&rsquo;t always produce a clear error message.</td>
+            <tr role="row">
+              <td role="cell"><strong>Barcode type</strong></td>
+              <td role="cell" data-label="What triggers rejection">gs1TradeItemIdentificationKeyValue doesn&rsquo;t match the recipient&rsquo;s expected barcode type. A UPC-A submitted where the retailer expects EAN-13 fails even though the underlying number is valid.</td>
+              <td role="cell" data-label="Food-brand note">US food brands almost always publish UPC-A (GTIN-12). Confirm the recipient&rsquo;s expected type before first publication. Mismatches don&rsquo;t always produce a clear error message.</td>
             </tr>
-            <tr>
-              <td><strong>Measurement units</strong></td>
-              <td>Dimensions or weights stored in one unit in the ERP, converted to another in the GDSN record. Rounding after conversion introduces a mismatch that passes validation but causes dimension chargebacks at receiving.</td>
-              <td>Store and publish in one unit system. Conversion at publication time is the source of the error: the retailer portal often stores values in a different unit than the GDSN record.</td>
+            <tr role="row">
+              <td role="cell"><strong>Measurement units</strong></td>
+              <td role="cell" data-label="What triggers rejection">Dimensions or weights stored in one unit in the ERP, converted to another in the GDSN record. Rounding after conversion introduces a mismatch that passes validation but causes dimension chargebacks at receiving.</td>
+              <td role="cell" data-label="Food-brand note">Store and publish in one unit system. Conversion at publication time is the source of the error: the retailer portal often stores values in a different unit than the GDSN record.</td>
             </tr>
-            <tr>
-              <td><strong>Allergen declarations</strong></td>
-              <td>Missing or incomplete for food categories. A record declaring &ldquo;Contains: milk&rdquo; but omitting soy passes GDSN validation. The gap surfaces at UNFI or KeHE downstream, not at publication.</td>
-              <td>A missing allergen field is the attribute most likely to be escalated beyond standard rejection. Both UNFI and KeHE apply their own allergen validation rules on top of GDSN&rsquo;s. See <a href="https://lailarallc.com/blog/unfi-vs-kehe-item-data-requirements-comparison">UNFI vs. KeHE item data comparison</a>.</td>
+            <tr role="row">
+              <td role="cell"><strong>Allergen declarations</strong></td>
+              <td role="cell" data-label="What triggers rejection">Missing or incomplete for food categories. A record declaring &ldquo;Contains: milk&rdquo; but omitting soy passes GDSN validation. The gap surfaces at UNFI or KeHE downstream, not at publication.</td>
+              <td role="cell" data-label="Food-brand note"><span class="cell-value">A missing allergen field is the attribute most likely to be escalated beyond standard rejection. Both UNFI and KeHE apply their own allergen validation rules on top of GDSN&rsquo;s. See <a href="https://lailarallc.com/blog/unfi-vs-kehe-item-data-requirements-comparison">UNFI vs. KeHE item data comparison</a>.</span></td>
             </tr>
-            <tr>
-              <td><strong>Net content</strong></td>
-              <td>Missing or misformatted. Required for all food items. Format must match the recipient&rsquo;s expected unit (oz vs.&nbsp;g).</td>
-              <td>Net content and net weight are different fields. Populating one and leaving the other blank is a common source of rejection for products with both volume and weight measurements.</td>
+            <tr role="row">
+              <td role="cell"><strong>Net content</strong></td>
+              <td role="cell" data-label="What triggers rejection">Missing or misformatted. Required for all food items. Format must match the recipient&rsquo;s expected unit (oz vs.&nbsp;g).</td>
+              <td role="cell" data-label="Food-brand note">Net content and net weight are different fields. Populating one and leaving the other blank is a common source of rejection for products with both volume and weight measurements.</td>
             </tr>
-            <tr>
-              <td><strong>Packaging material type</strong></td>
-              <td>Value not accepted by the recipient, or field left blank. Accepted values are enumerated (CERAMIC, CLOTH_OR_FABRIC, COMPOSITE, GLASS, etc.); free-text entries fail.</td>
-              <td>Sustainability reporting requirements are driving more recipients to enforce this field. Brands that left it optional before 2024 are increasingly seeing rejections in 2025-2026.</td>
+            <tr role="row">
+              <td role="cell"><strong>Packaging material type</strong></td>
+              <td role="cell" data-label="What triggers rejection">Value not accepted by the recipient, or field left blank. Accepted values are enumerated (CERAMIC, CLOTH_OR_FABRIC, COMPOSITE, GLASS, etc.); free-text entries fail.</td>
+              <td role="cell" data-label="Food-brand note">Sustainability reporting requirements are driving more recipients to enforce this field. Brands that left it optional before 2024 are increasingly seeing rejections in 2025-2026.</td>
             </tr>
-            <tr>
-              <td><strong>Country of origin</strong></td>
-              <td>Missing or wrong. Required in most food categories under US regulations.</td>
-              <td>Multi-ingredient products with components from different countries typically require the country of the final manufacturing step, not the country of each ingredient.</td>
+            <tr role="row">
+              <td role="cell"><strong>Country of origin</strong></td>
+              <td role="cell" data-label="What triggers rejection">Missing or wrong. Required in most food categories under US regulations.</td>
+              <td role="cell" data-label="Food-brand note">Multi-ingredient products with components from different countries typically require the country of the final manufacturing step, not the country of each ingredient.</td>
             </tr>
-            <tr>
-              <td><strong>Effective date</strong></td>
-              <td>Not advanced when republishing an update to an existing record. The effective date must be later than the previous publication date. An overlooked field causes rejection that has nothing to do with the data itself.</td>
-              <td>A packaging redesign or formula change flowing through GDSN requires an updated effective date. Build this into the change process before the first update, not after the first rejection.</td>
+            <tr role="row">
+              <td role="cell"><strong>Effective date</strong></td>
+              <td role="cell" data-label="What triggers rejection">Not advanced when republishing an update to an existing record. The effective date must be later than the previous publication date. An overlooked field causes rejection that has nothing to do with the data itself.</td>
+              <td role="cell" data-label="Food-brand note">A packaging redesign or formula change flowing through GDSN requires an updated effective date. Build this into the change process before the first update, not after the first rejection.</td>
             </tr>
-            <tr>
-              <td><strong>Description fields</strong></td>
-              <td>Short description, functional name, or additional item description missing, truncated, or containing invalid characters. Character limits and prohibited characters vary by recipient.</td>
-              <td>Em dashes, curly quotes, and non-ASCII characters in product names are common culprits. The rejection message names the field but not the specific character. Compare character-by-character against the recipient&rsquo;s spec.</td>
+            <tr role="row">
+              <td role="cell"><strong>Description fields</strong></td>
+              <td role="cell" data-label="What triggers rejection">Short description, functional name, or additional item description missing, truncated, or containing invalid characters. Character limits and prohibited characters vary by recipient.</td>
+              <td role="cell" data-label="Food-brand note">Em dashes, curly quotes, and non-ASCII characters in product names are common culprits. The rejection message names the field but not the specific character. Compare character-by-character against the recipient&rsquo;s spec.</td>
             </tr>
           </tbody>
         </table>
@@ -381,58 +381,58 @@
       <p>Required hierarchy, portal name, and the one thing that trips up new vendors, per retailer.</p>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Retailer</th>
-              <th>Portal / system</th>
-              <th>Required hierarchy</th>
-              <th>Keyed unit</th>
-              <th>Notorious gotcha</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Retailer</th>
+              <th role="columnheader">Portal / system</th>
+              <th role="columnheader">Required hierarchy</th>
+              <th role="columnheader">Keyed unit</th>
+              <th role="columnheader">Notorious gotcha</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td><strong>Walmart</strong></td>
-              <td>Supplier One (supplierone.walmart.com)<br><span style="font-size:12px;color:var(--text-secondary)">Replaced Item 360, September 2024</span></td>
-              <td>Each &rarr; Inner/Warehouse Pack &rarr; Case &rarr; Pallet; unique GTIN per level</td>
-              <td>Consumer unit (each)</td>
-              <td class="gotcha">Once an item is created in Walmart's catalog, its trade item hierarchy is permanent: an incorrect configuration can't be edited, only rebuilt as a new item, and changing the sellable quantity in a case requires acquiring a brand-new GTIN. Once GDSN-synced, dimensions also lock; corrections must flow through the data pool. (<a href="https://dimensions.lailarallc.com" style="color:var(--navy)">Dimension &amp; Weight Integrity &rarr;</a>)</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell"><strong>Walmart</strong></td>
+              <td role="cell" data-label="Portal / system"><span class="cell-value">Supplier One (supplierone.walmart.com)<br><span style="font-size:12px;color:var(--text-secondary)">Replaced Item 360, September 2024</span></span></td>
+              <td role="cell" data-label="Required hierarchy">Each &rarr; Inner/Warehouse Pack &rarr; Case &rarr; Pallet; unique GTIN per level</td>
+              <td role="cell" data-label="Keyed unit">Consumer unit (each)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha"><span class="cell-value">Once an item is created in Walmart's catalog, its trade item hierarchy is permanent: an incorrect configuration can't be edited, only rebuilt as a new item, and changing the sellable quantity in a case requires acquiring a brand-new GTIN. Once GDSN-synced, dimensions also lock; corrections must flow through the data pool. (<a href="https://dimensions.lailarallc.com" style="color:var(--navy)">Dimension &amp; Weight Integrity &rarr;</a>)</span></td>
             </tr>
-            <tr>
-              <td><strong>Costco</strong></td>
-              <td>Vendor Hub (hub.costco.com)</td>
-              <td>Item UPC + Case GTIN</td>
-              <td>Consumer unit (member-facing pack)</td>
-              <td class="gotcha">Costco's item setup is buyer-driven and barely publicly documented. Its notorious data landmines (ASN lot codes, quantity mismatches at ~$10/carton) surface at receiving, not at setup. <span style="font-size:12px;color:var(--text-secondary);font-style:normal">[EDI-vendor documentation, not Costco primary]</span></td>
+            <tr role="row">
+              <td role="cell"><strong>Costco</strong></td>
+              <td role="cell" data-label="Portal / system">Vendor Hub (hub.costco.com)</td>
+              <td role="cell" data-label="Required hierarchy">Item UPC + Case GTIN</td>
+              <td role="cell" data-label="Keyed unit">Consumer unit (member-facing pack)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha"><span class="cell-value">Costco's item setup is buyer-driven and barely publicly documented. Its notorious data landmines (ASN lot codes, quantity mismatches at ~$10/carton) surface at receiving, not at setup. <span style="font-size:12px;color:var(--text-secondary);font-style:normal">[EDI-vendor documentation, not Costco primary]</span></span></td>
             </tr>
-            <tr>
-              <td><strong>Whole Foods Market</strong></td>
-              <td>Vendor Internet Portal / VIP (vip.wholefoods.com) for cost file maintenance; new item setup via Amazon Grocery Central (grocerycentral.amazon.com)</td>
-              <td>Consumer unit; 13-digit barcode required for all packaged products</td>
-              <td>Consumer unit (each)</td>
-              <td class="gotcha">Whole Foods gates US item-setup documentation behind supplier login. Verify requirements directly in the portal; no publicly verifiable gotcha is listed here by design.</td>
+            <tr role="row">
+              <td role="cell"><strong>Whole Foods Market</strong></td>
+              <td role="cell" data-label="Portal / system">Vendor Internet Portal / VIP (vip.wholefoods.com) for cost file maintenance; new item setup via Amazon Grocery Central (grocerycentral.amazon.com)</td>
+              <td role="cell" data-label="Required hierarchy">Consumer unit; 13-digit barcode required for all packaged products</td>
+              <td role="cell" data-label="Keyed unit">Consumer unit (each)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha">Whole Foods gates US item-setup documentation behind supplier login. Verify requirements directly in the portal; no publicly verifiable gotcha is listed here by design.</td>
             </tr>
-            <tr>
-              <td><strong>UNFI</strong></td>
-              <td>SVHarbor (svharbor.unfi.com)</td>
-              <td>Consumer unit published via GDSN to GLN 0041130079153 ("UNFI Corporate"); Item Proposal in SVHarbor required to activate</td>
-              <td>Consumer unit (each)</td>
-              <td class="gotcha">Publishing to GLN 0041130079153 does not process the item: a separate Item Proposal must be submitted in SVHarbor, or the product sits inactive with no rejection notice.</td>
+            <tr role="row">
+              <td role="cell"><strong>UNFI</strong></td>
+              <td role="cell" data-label="Portal / system">SVHarbor (svharbor.unfi.com)</td>
+              <td role="cell" data-label="Required hierarchy">Consumer unit published via GDSN to GLN 0041130079153 ("UNFI Corporate"); Item Proposal in SVHarbor required to activate</td>
+              <td role="cell" data-label="Keyed unit">Consumer unit (each)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha">Publishing to GLN 0041130079153 does not process the item: a separate Item Proposal must be submitted in SVHarbor, or the product sits inactive with no rejection notice.</td>
             </tr>
-            <tr>
-              <td><strong>KeHE</strong></td>
-              <td>KeHE CONNECT&reg; (connectsupplier.kehe.com)</td>
-              <td>Each + Sellable Case Pack + Warehouse Receiving Pack: every level requires its own unique GTIN-14 (ITF-14)</td>
-              <td>Case (ordering unit)</td>
-              <td class="gotcha">KeHE requires a unique GTIN-14 at every packaging level. Creating it is solely the supplier's responsibility. The consumer unit UPC (GTIN-12) cannot serve as the case GTIN; errors surface at warehouse receiving, not at setup time.</td>
+            <tr role="row">
+              <td role="cell"><strong>KeHE</strong></td>
+              <td role="cell" data-label="Portal / system">KeHE CONNECT&reg; (connectsupplier.kehe.com)</td>
+              <td role="cell" data-label="Required hierarchy">Each + Sellable Case Pack + Warehouse Receiving Pack: every level requires its own unique GTIN-14 (ITF-14)</td>
+              <td role="cell" data-label="Keyed unit">Case (ordering unit)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha">KeHE requires a unique GTIN-14 at every packaging level. Creating it is solely the supplier's responsibility. The consumer unit UPC (GTIN-12) cannot serve as the case GTIN; errors surface at warehouse receiving, not at setup time.</td>
             </tr>
-            <tr>
-              <td><strong>Kroger</strong></td>
-              <td>Kroger Item API (KIA)<br><span style="font-size:12px;color:var(--text-secondary)">Certified providers: Syndigo, Salsify, 1WorldSync &middot; legacy VIP closed April 1, 2026</span></td>
-              <td>Consumer unit GTIN via certified provider syndication (Syndigo / Salsify / 1WorldSync)</td>
-              <td>Consumer unit (each)</td>
-              <td class="gotcha">Kroger no longer has one front door: new items now syndicate through one of three certified providers (Syndigo, Salsify, 1WorldSync) via the Kroger Item API, access to the legacy VIP portal ended April 1, 2026, and Our Brands / Harris Teeter items can for now go only through Syndigo (general merchandise and floral excepted).</td>
+            <tr role="row">
+              <td role="cell"><strong>Kroger</strong></td>
+              <td role="cell" data-label="Portal / system"><span class="cell-value">Kroger Item API (KIA)<br><span style="font-size:12px;color:var(--text-secondary)">Certified providers: Syndigo, Salsify, 1WorldSync &middot; legacy VIP closed April 1, 2026</span></span></td>
+              <td role="cell" data-label="Required hierarchy">Consumer unit GTIN via certified provider syndication (Syndigo / Salsify / 1WorldSync)</td>
+              <td role="cell" data-label="Keyed unit">Consumer unit (each)</td>
+              <td role="cell" data-label="Notorious gotcha" class="gotcha">Kroger no longer has one front door: new items now syndicate through one of three certified providers (Syndigo, Salsify, 1WorldSync) via the Kroger Item API, access to the legacy VIP portal ended April 1, 2026, and Our Brands / Harris Teeter items can for now go only through Syndigo (general merchandise and floral excepted).</td>
             </tr>
           </tbody>
         </table>
@@ -506,27 +506,27 @@
       </div>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Density (lbs/ft³)</th>
-              <th>NMFC Class</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Density (lbs/ft³)</th>
+              <th role="columnheader">NMFC Class</th>
             </tr>
           </thead>
-          <tbody>
-            <tr><td>50 or greater</td><td><strong>50</strong></td></tr>
-            <tr><td>35-&lt;50</td><td><strong>55</strong></td></tr>
-            <tr><td>30-&lt;35</td><td><strong>60</strong></td></tr>
-            <tr><td>22.5-&lt;30</td><td><strong>65</strong></td></tr>
-            <tr><td>15-&lt;22.5</td><td><strong>70</strong></td></tr>
-            <tr><td>12-&lt;15</td><td><strong>85</strong></td></tr>
-            <tr><td>10-&lt;12</td><td><strong>92.5</strong></td></tr>
-            <tr><td>8-&lt;10</td><td><strong>100</strong></td></tr>
-            <tr><td>6-&lt;8</td><td><strong>125</strong></td></tr>
-            <tr><td>4-&lt;6</td><td><strong>175</strong></td></tr>
-            <tr><td>2-&lt;4</td><td><strong>250</strong></td></tr>
-            <tr><td>1-&lt;2</td><td><strong>300</strong></td></tr>
-            <tr><td>Less than 1</td><td><strong>400</strong></td></tr>
+          <tbody role="rowgroup">
+            <tr role="row"><td role="cell">50 or greater</td><td role="cell" data-label="NMFC Class"><strong>50</strong></td></tr>
+            <tr role="row"><td role="cell">35-&lt;50</td><td role="cell" data-label="NMFC Class"><strong>55</strong></td></tr>
+            <tr role="row"><td role="cell">30-&lt;35</td><td role="cell" data-label="NMFC Class"><strong>60</strong></td></tr>
+            <tr role="row"><td role="cell">22.5-&lt;30</td><td role="cell" data-label="NMFC Class"><strong>65</strong></td></tr>
+            <tr role="row"><td role="cell">15-&lt;22.5</td><td role="cell" data-label="NMFC Class"><strong>70</strong></td></tr>
+            <tr role="row"><td role="cell">12-&lt;15</td><td role="cell" data-label="NMFC Class"><strong>85</strong></td></tr>
+            <tr role="row"><td role="cell">10-&lt;12</td><td role="cell" data-label="NMFC Class"><strong>92.5</strong></td></tr>
+            <tr role="row"><td role="cell">8-&lt;10</td><td role="cell" data-label="NMFC Class"><strong>100</strong></td></tr>
+            <tr role="row"><td role="cell">6-&lt;8</td><td role="cell" data-label="NMFC Class"><strong>125</strong></td></tr>
+            <tr role="row"><td role="cell">4-&lt;6</td><td role="cell" data-label="NMFC Class"><strong>175</strong></td></tr>
+            <tr role="row"><td role="cell">2-&lt;4</td><td role="cell" data-label="NMFC Class"><strong>250</strong></td></tr>
+            <tr role="row"><td role="cell">1-&lt;2</td><td role="cell" data-label="NMFC Class"><strong>300</strong></td></tr>
+            <tr role="row"><td role="cell">Less than 1</td><td role="cell" data-label="NMFC Class"><strong>400</strong></td></tr>
           </tbody>
         </table>
       </div>
@@ -542,39 +542,39 @@
       </div>
 
       <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Carrier / Service</th>
-              <th>Divisor</th>
-              <th>Notes</th>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader">Carrier / Service</th>
+              <th role="columnheader">Divisor</th>
+              <th role="columnheader">Notes</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>UPS (account / daily rates)</td>
-              <td><strong>139</strong></td>
-              <td>Ground, 2nd Day Air, Next Day Air</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell">UPS (account / daily rates)</td>
+              <td role="cell" data-label="Divisor"><strong>139</strong></td>
+              <td role="cell" data-label="Notes">Ground, 2nd Day Air, Next Day Air</td>
             </tr>
-            <tr>
-              <td>UPS (retail / walk-in rates)</td>
-              <td>166</td>
-              <td>UPS Store or counter rates without a contract; high-volume shippers can negotiate 139</td>
+            <tr role="row">
+              <td role="cell">UPS (retail / walk-in rates)</td>
+              <td role="cell" data-label="Divisor">166</td>
+              <td role="cell" data-label="Notes">UPS Store or counter rates without a contract; high-volume shippers can negotiate 139</td>
             </tr>
-            <tr>
-              <td>FedEx (domestic)</td>
-              <td><strong>139</strong></td>
-              <td>Ground, Home Delivery, Express</td>
+            <tr role="row">
+              <td role="cell">FedEx (domestic)</td>
+              <td role="cell" data-label="Divisor"><strong>139</strong></td>
+              <td role="cell" data-label="Notes">Ground, Home Delivery, Express</td>
             </tr>
-            <tr>
-              <td>USPS</td>
-              <td>166</td>
-              <td>Priority Mail and Priority Mail Express confirmed; threshold &gt;1&nbsp;ft&sup3; (1,728&nbsp;in&sup3;). USPS Ground Advantage rule varies. Verify at usps.com before relying on this row.</td>
+            <tr role="row">
+              <td role="cell">USPS</td>
+              <td role="cell" data-label="Divisor">166</td>
+              <td role="cell" data-label="Notes">Priority Mail and Priority Mail Express confirmed; threshold &gt;1&nbsp;ft&sup3; (1,728&nbsp;in&sup3;). USPS Ground Advantage rule varies. Verify at usps.com before relying on this row.</td>
             </tr>
-            <tr>
-              <td>LTL freight</td>
-              <td>N/A</td>
-              <td>LTL uses density &rarr; freight class, not a DIM divisor (see NMFC table above)</td>
+            <tr role="row">
+              <td role="cell">LTL freight</td>
+              <td role="cell" data-label="Divisor">N/A</td>
+              <td role="cell" data-label="Notes">LTL uses density &rarr; freight class, not a DIM divisor (see NMFC table above)</td>
             </tr>
           </tbody>
         </table>
