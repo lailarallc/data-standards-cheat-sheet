@@ -486,6 +486,73 @@ p.footnote {
 
   table { font-size: 13px; }
 
+  /* Every table stacks each row as a block of labeled lines: nothing
+     scrolls sideways, in a box or otherwise (owner rule, 2026-12-09).
+     The first cell names the row; the rest carry data-label from their
+     column header. */
+  .table-wrapper { overflow-x: visible; }
+
+  table,
+  tbody,
+  tfoot,
+  tr,
+  td {
+    display: block;
+    width: 100%;
+  }
+
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  tbody tr,
+  tbody tr:last-child {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--gridline);
+  }
+
+  tbody td {
+    border: none;
+    padding: 4px 12px;
+  }
+
+  td[data-label] {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  td[data-label]::before {
+    content: attr(data-label);
+    flex: 0 0 auto;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 600;
+    text-align: left;
+    color: var(--text-secondary);
+  }
+
+  /* Cells that mix text and inline markup wrap it in .cell-value, so the
+     value stays one flex item beside its label. */
+  td[data-label] > .cell-value { display: block; }
+
+  /* A blank cell would leave a bare label with nothing beside it. */
+  td:empty { display: none; }
+
+  tfoot tr {
+    background: var(--london-95);
+    border-top: 2px solid var(--gridline);
+  }
+
   dl { grid-template-columns: 1fr; gap: 2px 0; }
   dt { padding-bottom: 0; }
 
